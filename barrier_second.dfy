@@ -123,6 +123,8 @@ method Main() {
   i := printLog(i, x);
   x.Update(newOpenSignal := true,  newDangerSignal := false);
   i := printLog(i, x);
+  x.Update(newOpenSignal := false,  newDangerSignal := false);
+  i := printLog(i, x);
   x.Update(newOpenSignal := true,  newDangerSignal := true);
   i := printLog(i, x);
   x.Update(newOpenSignal := true,  newDangerSignal := true);
